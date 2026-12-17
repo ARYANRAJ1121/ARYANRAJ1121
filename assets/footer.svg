@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="0.5" stop-color="#bb9af7"/><stop offset="1" stop-color="#2ac3de"/></linearGradient>
+<linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset="0.5" stop-color="#bb9af7" stop-opacity="0.6"/><stop offset="1" stop-color="#2ac3de" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 70 Q125 20 250 70 T500 70 T750 70 T1000 70 V120 H0Z" fill="url(#w)"><animateTransform attributeName="transform" type="translate" values="0 0;-250 0;0 0" dur="10s" repeatCount="indefinite"/></path>
+<text x="500" y="58" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="url(#g)">Thanks for stopping by ✦</text>
+<text x="500" y="88" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Open to talk about agents, reliability, and building AI systems that fail safely.</text>
+</svg>
