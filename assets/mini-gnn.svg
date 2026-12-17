@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 130" width="490" height="130">
-<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0f0f18"/><stop offset="1" stop-color="#08080d"/></linearGradient></defs>
-<rect x="1" y="1" width="488" height="128" rx="14" fill="url(#g)" stroke="#23232f" stroke-width="2"/>
-<rect x="1" y="26" width="3" height="40" fill="#b3a6ff"/>
-<text x="24" y="38" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#b3a6ff">IIT DELHI</text>
-<text x="24" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#f0ede6">LLM × GNN on EHR</text>
-<text x="24" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">Graph networks and language models over</text><text x="24" y="111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">structured and free-text records.</text>
-<polyline points="330,78.0 338,84.7 346,89.7 354,91.3 362,88.8 370,82.6 378,74.4 386,66.2 394,60.2 402,58.0 410,59.8 418,65.0 426,71.6 434,77.6 442,80.8 450,80.0 458,75.3 466,67.7 474,59.2 482,52.1" fill="none" stroke="#b3a6ff" stroke-width="1.8" stroke-opacity="0.8" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 136" width="490" height="136">
+<rect x="1" y="1" width="488" height="134" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="24" y="36" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#a371f7">MISN LAB, IIT DELHI</text>
+<text x="24" y="66" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e6edf3">LLM × GNN on EHR</text>
+<text x="24" y="94" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Graph networks and language models over</text><text x="24" y="114" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">patient records.</text>
+<polyline points="340.0,84.2 347.5,90.3 355.0,94.8 362.5,96.3 370.0,93.9 377.5,88.1 385.0,80.4 392.5,72.7 400.0,67.1 407.5,65.0 415.0,66.6 422.5,71.3 430.0,77.5 437.5,82.9 445.0,85.8 452.5,85.1 460.0,80.6 467.5,73.5 475.0,65.5 482.5,58.9" fill="none" stroke="#a371f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>

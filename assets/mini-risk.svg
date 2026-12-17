@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 130" width="490" height="130">
-<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0f0f18"/><stop offset="1" stop-color="#08080d"/></linearGradient></defs>
-<rect x="1" y="1" width="488" height="128" rx="14" fill="url(#g)" stroke="#23232f" stroke-width="2"/>
-<rect x="1" y="26" width="3" height="40" fill="#ff8a7a"/>
-<text x="24" y="38" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#ff8a7a">FINTECH ML</text>
-<text x="24" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#f0ede6">Risk Intelligence Engine</text>
-<text x="24" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">Credit default prediction, anomaly detection and</text><text x="24" y="111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">risk dashboards.</text>
-<polyline points="330,90.6 338,92.9 346,91.2 354,85.6 362,77.6 370,69.2 378,62.7 386,59.7 394,60.8 402,65.5 410,72.1 418,78.3 426,82.1 434,82.1 442,78.1 450,70.9 458,62.4 466,54.8 474,50.2 482,49.6" fill="none" stroke="#ff8a7a" stroke-width="1.8" stroke-opacity="0.8" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 136" width="490" height="136">
+<rect x="1" y="1" width="488" height="134" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="24" y="36" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#f85149">FINTECH ML</text>
+<text x="24" y="66" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#e6edf3">Risk Intelligence Engine</text>
+<text x="24" y="94" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Credit default prediction, anomaly detection</text><text x="24" y="114" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">and dashboards.</text>
+<polyline points="340.0,95.8 347.5,97.9 355.0,96.2 362.5,91.0 370.0,83.5 377.5,75.6 385.0,69.5 392.5,66.7 400.0,67.7 407.5,72.0 415.0,78.0 422.5,83.7 430.0,87.2 437.5,87.1 445.0,83.3 452.5,76.5 460.0,68.6 467.5,61.5 475.0,57.2 482.5,56.5" fill="none" stroke="#f85149" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>

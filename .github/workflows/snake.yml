@@ -17,10 +17,10 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-      - name: Build stats card
+      - name: Build stats card and companion
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python assets/stats.py ${{ github.repository_owner }} dist/stats.svg
+        run: python assets/stats.py ${{ github.repository_owner }} dist
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
