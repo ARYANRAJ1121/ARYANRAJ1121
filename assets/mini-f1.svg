@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 130" width="490" height="130">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0f0f18"/><stop offset="1" stop-color="#08080d"/></linearGradient></defs>
+<rect x="1" y="1" width="488" height="128" rx="14" fill="url(#g)" stroke="#23232f" stroke-width="2"/>
+<rect x="1" y="26" width="3" height="40" fill="#7cd4ff"/>
+<text x="24" y="38" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#7cd4ff">FASTF1</text>
+<text x="24" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#f0ede6">F1 Replay + Predictor</text>
+<text x="24" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">Telemetry race replay and a 2025 season results</text><text x="24" y="111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">model.</text>
+<polyline points="330,67.3 338,71.3 346,77.6 354,84.1 362,88.6 370,89.5 378,86.3 386,79.6 394,71.2 402,63.2 410,57.9 418,56.4 426,58.9 434,64.5 442,71.2 450,76.8 458,79.3 466,77.8 474,72.5 482,64.5" fill="none" stroke="#7cd4ff" stroke-width="1.8" stroke-opacity="0.8" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>

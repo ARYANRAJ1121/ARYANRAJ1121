@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 130" width="490" height="130">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0f0f18"/><stop offset="1" stop-color="#08080d"/></linearGradient></defs>
+<rect x="1" y="1" width="488" height="128" rx="14" fill="url(#g)" stroke="#23232f" stroke-width="2"/>
+<rect x="1" y="26" width="3" height="40" fill="#e6c07b"/>
+<text x="24" y="38" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#e6c07b">NASA PCOE</text>
+<text x="24" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#f0ede6">Battery Diagnostics</text>
+<text x="24" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">LSTM for charge, XGBoost for health, LSTM for</text><text x="24" y="111" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8a8a96">remaining life.</text>
+<polyline points="330,70.8 338,65.7 346,64.6 354,67.5 362,73.3 370,80.0 378,85.3 386,87.6 394,85.7 402,80.0 410,71.9 418,63.6 426,57.2 434,54.3 442,55.6 450,60.3 458,66.9 466,73.1 474,76.8 482,76.7" fill="none" stroke="#e6c07b" stroke-width="1.8" stroke-opacity="0.8" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="5s" repeatCount="indefinite"/></polyline></svg>

@@ -1,3 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="1000" height="70">
-<text x="0" y="46" font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" font-size="34" fill="#e8e6e1">More projects</text>
-<line x1="251" y1="36" x2="1000" y2="36" stroke="#23232f"/><circle cx="251" cy="36" r="3" fill="#d9b877"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 80" width="1000" height="80">
+<text x="2" y="50" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#e6c07b">03 /</text>
+<text x="62" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#f0ede6">More experiments</text>
+<line x1="374" y1="42" x2="1000" y2="42" stroke="#23232f"/><circle cx="374" cy="42" r="3.5" fill="#e6c07b"><animate attributeName="cx" values="374;1000;374" dur="8s" repeatCount="indefinite"/></circle></svg>
