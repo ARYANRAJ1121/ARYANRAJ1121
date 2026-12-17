@@ -31,41 +31,8 @@ def wrap(text, n):
 DOTS = '<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" fill-opacity="0.05"/></pattern>'
 
 
-# =============== HERO ===============
-def hero():
-    ny, xs = 376, [130, 315, 500, 685, 870]
-    labels = ["ingest", "plan", "retrieve", "verify", "answer"]
-    s = ""
-    for a, b in zip(xs, xs[1:]):
-        s += f'<line x1="{a+24}" y1="{ny}" x2="{b-24}" y2="{ny}" stroke="{LINE}" stroke-width="2"/>'
-    arc = f"M{xs[1]},{ny-24} C{xs[1]+80},{ny-84} {xs[3]-80},{ny-84} {xs[3]},{ny-24}"
-    s += f'<path d="{arc}" fill="none" stroke="{GREEN}" stroke-width="2" stroke-dasharray="5 6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.40;0.43;0.80;0.83;1" dur="10s" repeatCount="indefinite"/></path>'
-    s += f'<text x="500" y="{ny-72}" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{GREEN}" opacity="0">fallback engaged · failed safe<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.80;0.83;1" dur="10s" repeatCount="indefinite"/></text>'
-    s += f'<text x="500" y="{ny+54}" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{RED}" opacity="0">fault injected: provider outage<animate attributeName="opacity" values="0;0;1;0.4;1;0.4;1;0;0" keyTimes="0;0.32;0.34;0.4;0.46;0.52;0.6;0.78;1" dur="10s" repeatCount="indefinite"/></text>'
-    for i, (x, lb) in enumerate(zip(xs, labels)):
-        anim = f'<animate attributeName="stroke" values="{LINE};{LINE};{RED};{RED};{LINE};{LINE}" keyTimes="0;0.31;0.33;0.76;0.80;1" dur="10s" repeatCount="indefinite"/><animate attributeName="fill" values="{PANEL};{PANEL};#3d1418;#3d1418;{PANEL};{PANEL}" keyTimes="0;0.31;0.33;0.76;0.80;1" dur="10s" repeatCount="indefinite"/>' if i == 2 else ""
-        s += f'<rect x="{x-24}" y="{ny-24}" width="48" height="48" rx="12" fill="{PANEL}" stroke="{LINE}" stroke-width="2">{anim}</rect>'
-        s += f'<text x="{x}" y="{ny+5}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="{TEXT}">A{i+1}</text>'
-        if i != 2:
-            s += f'<text x="{x}" y="{ny+46}" text-anchor="middle" font-family="{MONO}" font-size="11" letter-spacing="1" fill="{MUTED}">{lb}</text>'
-    s += f'<rect x="{xs[2]-24}" y="{ny-24}" width="48" height="48" rx="12" fill="none" stroke="{RED}" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.32;0.34;0.45;1" dur="10s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9" keyTimes="0;0.32;0.45;1" dur="10s" repeatCount="indefinite" additive="sum"/></rect>'.replace('<animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9" keyTimes="0;0.32;0.45;1" dur="10s" repeatCount="indefinite" additive="sum"/>', '')
-    s += f'<circle r="5" fill="{BLUE}"><animateMotion dur="10s" repeatCount="indefinite" path="M{xs[0]+24},{ny} L{xs[2]-24},{ny}" keyPoints="0;0;1;1" keyTimes="0;0.02;0.31;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.31;0.32;1" dur="10s" repeatCount="indefinite"/></circle>'
-    pb = f"M{xs[1]},{ny-24} C{xs[1]+80},{ny-84} {xs[3]-80},{ny-84} {xs[3]},{ny-24} L{xs[3]},{ny} L{xs[4]-24},{ny}"
-    s += f'<circle r="5" fill="{GREEN}" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="{pb}" keyPoints="0;0;1;1" keyTimes="0;0.43;0.78;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.43;0.45;0.78;0.80;1" dur="10s" repeatCount="indefinite"/></circle>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
-<defs>{DOTS}<radialGradient id="g1" cx="0.12" cy="0.05" r="0.7"><stop offset="0" stop-color="{BLUE}" stop-opacity="0.16"/><stop offset="1" stop-color="{BLUE}" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect x="1" y="1" width="998" height="468" rx="14"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1000" height="470" fill="{BG}"/><rect width="1000" height="470" fill="url(#dots)"/><rect width="1000" height="470" fill="url(#g1)"/>
-<circle cx="52" cy="54" r="5" fill="{GREEN}"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="68" y="59" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{MUTED}">chaos run 1121 · 5 agents · live</text>
-<text x="48" y="168" font-family="{SANS}" font-size="92" font-weight="800" letter-spacing="-3" fill="{TEXT}">Aryan Raj</text>
-<text x="52" y="212" font-family="{SANS}" font-size="25" fill="#c9d1d9">I build AI systems, then I try to break them.</text>
-<text x="52" y="242" font-family="{SANS}" font-size="15" fill="{MUTED}">LLM infrastructure · agent reliability · machine learning   |   MISN Lab, IIT Delhi   |   New Delhi</text>
-{s}</g>
-<rect x="1" y="1" width="998" height="468" rx="14" fill="none" stroke="{LINE}" stroke-width="2"/></svg>'''
-
-
-w("hero.svg", hero())
+# =============== HERO (cinematic, see hero_cinematic.py) ===============
+import hero_cinematic  # noqa: F401  (writes hero.svg)
 
 
 # =============== CONSOLE ===============
