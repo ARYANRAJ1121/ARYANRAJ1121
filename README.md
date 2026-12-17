@@ -60,8 +60,7 @@ Everything else is on my [repositories page](https://github.com/ARYANRAJ1121?tab
 <img src="assets/h-activity.svg" width="100%" alt="Activity" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ARYANRAJ1121&show_icons=true&hide_border=true&bg_color=0a0a0f&title_color=d9b877&icon_color=d9b877&text_color=c9c7c0&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARYANRAJ1121&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=d9b877&text_color=c9c7c0&langs_count=6" height="170" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/ARYANRAJ1121/ARYANRAJ1121/output/stats.svg" width="100%" alt="Repositories, stars, contributions, streak and top languages" />
 </p>
 
 <p align="center">
