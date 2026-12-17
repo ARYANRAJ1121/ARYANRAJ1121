@@ -7,6 +7,8 @@
   <a href="https://github.com/ARYANRAJ1121?tab=repositories"><img src="https://img.shields.io/badge/Repositories-33-21262d?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
   <a href="https://coalai-site.vercel.app"><img src="https://img.shields.io/badge/COALAI-live_site-21262d?style=for-the-badge&logo=vercel&logoColor=white" alt="COALAI" /></a>
   <a href="https://echo-green-pi.vercel.app"><img src="https://img.shields.io/badge/ECHO-live_demo-21262d?style=for-the-badge&logo=vercel&logoColor=7aa2f7" alt="ECHO" /></a>
+  <a href="https://www.linkedin.com/in/aryanraj11/"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/NKZDJcZkht/"><img src="https://img.shields.io/badge/LeetCode-21262d?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
   <img src="https://komarev.com/ghpvc/?username=ARYANRAJ1121&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
