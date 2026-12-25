@@ -24,20 +24,20 @@ I work on **LLM infrastructure**, **multi-agent reliability** and **applied mach
 
 <img src="assets/h-work.svg?v=5" width="100%" alt="Selected work" />
 
-<a href="https://github.com/ARYANRAJ1121/COALAI"><img src="assets/project-coalai.svg?v=5" width="100%" alt="COALAI: cost-optimized LLM gateway" /></a>
+<a href="https://github.com/ARYANRAJ1121/COALAI"><img src="assets/project-coalai.svg?v=6" width="100%" alt="COALAI: cost-optimized LLM gateway" /></a>
 <p align="center"><a href="https://github.com/ARYANRAJ1121/COALAI"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://coalai-site.vercel.app"><b>Live demo</b></a></p>
 
-<a href="https://github.com/ARYANRAJ1121/Tripwire"><img src="assets/project-tripwire.svg?v=5" width="100%" alt="Tripwire: chaos testing for multi-agent LLM pipelines" /></a>
-<p align="center"><a href="https://github.com/ARYANRAJ1121/Tripwire"><b>Code</b></a></p>
+<a href="https://github.com/ARYANRAJ1121/Tripwire"><img src="assets/project-tripwire.svg?v=6" width="100%" alt="Tripwire: chaos testing for multi-agent LLM pipelines" /></a>
+<p align="center"><a href="https://github.com/ARYANRAJ1121/Tripwire"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://tripwire-harness.vercel.app/"><b>Live demo</b></a></p>
 
-<a href="https://github.com/ARYANRAJ1121/OpsPilot"><img src="assets/project-opspilot.svg?v=5" width="100%" alt="OpsPilot: multi-agent incident response" /></a>
-<p align="center"><a href="https://github.com/ARYANRAJ1121/OpsPilot"><b>Code</b></a></p>
+<a href="https://github.com/ARYANRAJ1121/OpsPilot"><img src="assets/project-opspilot.svg?v=6" width="100%" alt="OpsPilot: multi-agent incident response" /></a>
+<p align="center"><a href="https://github.com/ARYANRAJ1121/OpsPilot"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://opspilot-website-kappa.vercel.app/"><b>Live demo</b></a></p>
 
-<a href="https://github.com/ARYANRAJ1121/ECHO"><img src="assets/project-echo.svg?v=5" width="100%" alt="ECHO: detecting tacit collusion in AI pricing agents" /></a>
+<a href="https://github.com/ARYANRAJ1121/ECHO"><img src="assets/project-echo.svg?v=6" width="100%" alt="ECHO: detecting tacit collusion in AI pricing agents" /></a>
 <p align="center"><a href="https://github.com/ARYANRAJ1121/ECHO"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://echo-green-pi.vercel.app"><b>Live demo</b></a></p>
 
-<a href="https://github.com/ARYANRAJ1121/groundwork-mcp"><img src="assets/project-groundwork.svg?v=5" width="100%" alt="groundwork-mcp: local GitHub knowledge-base MCP server" /></a>
-<p align="center"><a href="https://github.com/ARYANRAJ1121/groundwork-mcp"><b>Code</b></a></p>
+<a href="https://github.com/ARYANRAJ1121/groundwork-mcp"><img src="assets/project-groundwork.svg?v=6" width="100%" alt="groundwork-mcp: local GitHub knowledge-base MCP server" /></a>
+<p align="center"><a href="https://github.com/ARYANRAJ1121/groundwork-mcp"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://aryanraj1121.github.io/groundwork-mcp/"><b>Live demo</b></a></p>
 
 <img src="assets/h-companion.svg?v=5" width="100%" alt="Companion" />
 

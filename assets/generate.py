@@ -99,44 +99,22 @@ def img_content(name):
     return f'<image href="data:image/jpeg;base64,{b64(name)}" x="0" y="0" width="440" height="275" preserveAspectRatio="xMidYMid slice"/>'
 
 
-def term_content(lines, title):
-    defs, body = typed([(p, t, col, pc) for p, t, col, pc in lines], 16, 36, 29, 14, size=12.5, cw=7.55)
-    return f'<defs>{defs}</defs><rect width="440" height="275" fill="{BG}"/><text x="16" y="18" font-family="{MONO}" font-size="10.5" letter-spacing="2" fill="{MUTED}">{esc(title)}</text>{body}'
-
-
-OPS = [("> ", "alert received (Slack)", TEXT, AMBER),
-       ("  ▸ ", "investigate .... evidence gathered", "#c9d1d9", MUTED),
-       ("  ▸ ", "plan ........... 3 candidate actions", "#c9d1d9", MUTED),
-       ("  ✓ ", "provenance ..... cites real tool outputs", GREEN, GREEN),
-       ("  ✓ ", "policy ......... tier checked", GREEN, GREEN),
-       ("  ! ", "confidence ..... below threshold", AMBER, AMBER),
-       ("  ▸ ", "route .......... HUMAN APPROVAL", TEXT, PURPLE),
-       ("> ", "approved in Slack. executing (dry-run)", TEXT, AMBER)]
-GW = [("> ", 'ingest_repo("owner/repo")', TEXT, BLUE),
-      ("  ▸ ", "cloned · parsed · indexed", "#c9d1d9", MUTED),
-      ("> ", 'query_symbols(name="AuthMiddleware")', TEXT, BLUE),
-      ("  ▸ ", "src/auth.py:42  class AuthMiddleware", "#c9d1d9", MUTED),
-      ("> ", "get_call_graph(symbol)", TEXT, BLUE),
-      ("  ▸ ", "12 callers · 3 callees", "#c9d1d9", MUTED),
-      ("> ", 'search_code("rate limit")', TEXT, BLUE),
-      ("  ✓ ", "answer with file:line citations", GREEN, GREEN)]
-
 CARDS = [
     ("01", "coalai", "COALAI", "LLM GATEWAY", "One OpenAI-compatible endpoint in front of every model, with the controls a team needs.",
      ["Per-tenant keys, budgets and model allowlists", "Automatic fallback when a provider fails", "Cost tracking and an audit trail on every request"],
      ["Python", "FastAPI", "PostgreSQL", "Redis"], AMBER, "coalai-site.vercel.app", lambda: img_content("coalai.jpg")),
     ("02", "tripwire", "Tripwire", "CHAOS TESTING", "A harness that breaks multi-agent LLM pipelines on purpose and measures how they fail.",
      ["Runs a real 5-agent clinical RAG pipeline", "Kills the provider, drains the budget, cuts the network", "Finds failures that look fine but are wrong"],
-     ["Python", "Multi-agent", "RAG", "CI"], RED, "github.com/ARYANRAJ1121/Tripwire", lambda: img_content("tripwire.jpg")),
+     ["Python", "Multi-agent", "RAG", "CI"], RED, "tripwire-harness.vercel.app", lambda: img_content("tripwire.jpg")),
     ("03", "opspilot", "OpsPilot", "INCIDENT RESPONSE", "Agentic incident response: alert in, gated remediation out. The LLM suggests, code decides.",
      ["Provenance, policy and confidence gates, no LLM", "Resists prompt injection from alert text", "Human approval via Slack, web UI or CLI"],
-     ["Python", "LangGraph", "FastAPI", "Slack"], PURPLE, "opspilot · incident #1121", lambda: term_content(OPS, "OPSPILOT · EXAMPLE RUN")),
+     ["Python", "LangGraph", "FastAPI", "Slack"], PURPLE, "opspilot-website-kappa.vercel.app", lambda: img_content("opspilot.jpg")),
     ("04", "echo", "ECHO", "ALGORITHMIC ANTITRUST", "Simulation lab for tacit collusion between autonomous AI pricing agents.",
      ["Five agents set prices with zero communication", "Heuristic, Q-learning, DQN and LLM agents on real data", "Collusion index plus antitrust policy tests"],
      ["Python", "FastAPI", "WebSocket", "RL"], GREEN, "echo-green-pi.vercel.app", lambda: img_content("echo.jpg")),
     ("05", "groundwork", "groundwork-mcp", "MCP SERVER", "Turns any GitHub repo into a local, citation-grounded knowledge base for your agent.",
      ["Clones, parses and indexes the repo locally", "Symbols, call graph and import edges", "Zero cost, no cloud dependencies"],
-     ["Python", "MCP", "Code search", "Local-first"], BLUE, "mcp · groundwork", lambda: term_content(GW, "GROUNDWORK · EXAMPLE SESSION")),
+     ["Python", "MCP", "Code search", "Local-first"], BLUE, "aryanraj1121.github.io/groundwork-mcp", lambda: img_content("groundwork.jpg")),
 ]
 
 
